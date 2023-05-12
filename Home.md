@@ -41,7 +41,10 @@ Describe the configuration files you need by declaring enum fields marked with `
       USER_DATA,
       
       @Config(path = "world.yml", defaultResource = "configs/world.yml", autoSave = true)
-      WORLD_SETTINGS
+      WORLD_SETTINGS,
+
+      @Config(path = "optional.yml", saveDefaultResource = false)
+      OPTIONAL_CONFIG
   
   }
   ```
