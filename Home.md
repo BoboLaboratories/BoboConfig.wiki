@@ -77,7 +77,7 @@ public final class MyPlugin extends JavaPlugin {
     @Override
     public void onEnable() {
         configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
-        configurationManger.onEnable();
+        configurationManager.onEnable();
     }
 
     @Override
