@@ -4,7 +4,7 @@ BoboLabs YAML configuration library is a powerful and flexible cross-platform wr
 ### Main characteristics
 - finely tuned for *Minecraft* development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), but also compatible with any type of Java project
 - flexible and _customizable_ usage in both simple and complex projects (see the examples below)
-- _thread-safe_ (expecially useful for Folia projects due to its multithreaded nature)
+- _thread-safe_ (especially useful for Folia projects due to its multithreaded nature)
 - easily handles _multiple_ config files
 - both manual and _auto save_ support
 - fully _reloadable_ configurations
