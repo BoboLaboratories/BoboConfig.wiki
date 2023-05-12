@@ -51,7 +51,7 @@ Describe the configuration files you need by declaring enum fields marked with `
 Then proceed by creating a `ConfigurationManager` which will load the files according to the provided enum.  
 
 ```java
-ConfigurationManger<Configs> configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
+ConfigurationManager<Configs> configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
 configurationManager.onEnable();
 ```
 
