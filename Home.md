@@ -72,7 +72,7 @@ int guiSize = config.getInt("gui.size");
 ```java
 public final class MyPlugin extends JavaPlugin {
 
-    private ConfigurationManger<Configs> configurationManager;
+    private ConfigurationManager<Configs> configurationManager;
 
     @Override
     public void onEnable() {
