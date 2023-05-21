@@ -15,7 +15,17 @@ We write code, you enjoy it :D
 
 ## BoboConfig
 
-A thread-safe, cross-platform YAML 1.1 configuration library which provides reload and auto-save capabilities. Also very ✨professional✨.
+A thread-safe YAML 1.1 configuration library which provides reload and auto-save capabilities. Also very ✨professional✨.
+
+#### Main characteristics
+- finely tuned for *Minecraft* development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), but also compatible with any sort of Java project
+- flexible and _customizable_ usage in both simple and complex projects (see the examples below)
+- _thread-safe_ (especially useful for Folia projects due to its multithreaded nature)
+- easily handles _multiple_ configuration files
+- both manual and _auto save_ support
+- fully _reloadable_ configurations
+
+<br>
 
 ### Usage
 
